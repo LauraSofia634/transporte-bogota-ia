@@ -1,0 +1,329 @@
+{
+  "publicaciones": 600,
+  "spacy": false,
+  "menciones_por_lugar": {
+    "Bosa": 57,
+    "Suba": 44,
+    "Usme": 66,
+    "Calle 80": 57,
+    "Portal Sur": 48,
+    "Kennedy": 44,
+    "Soacha": 20,
+    "Engativá": 27,
+    "Ciudad Bolívar": 25,
+    "Portal Américo": 73,
+    "Avenida Caracas": 66,
+    "Autopista Norte": 17,
+    "Portal Norte": 40,
+    "Fontibón": 16
+  },
+  "resumen": {
+    "problemas": {
+      "Frecuencia insuficiente": 152,
+      "Desvíos / bloqueos": 78,
+      "Demora / tiempo de espera": 100,
+      "Aglomeración / buses llenos": 139,
+      "Fallas operativas": 57,
+      "Inseguridad": 64
+    },
+    "horas": {
+      "6": 67,
+      "19": 66,
+      "10": 11,
+      "17": 47,
+      "13": 12,
+      "9": 14,
+      "7": 44,
+      "8": 48,
+      "18": 47,
+      "16": 16,
+      "15": 12,
+      "5": 12,
+      "14": 13,
+      "12": 13,
+      "11": 10,
+      "20": 6,
+      "21": 9
+    },
+    "matriz": {
+      "Bosa": {
+        "Demora / tiempo de espera": 3,
+        "Frecuencia insuficiente": 32,
+        "Fallas operativas": 6,
+        "Inseguridad": 7,
+        "Aglomeración / buses llenos": 2,
+        "Desvíos / bloqueos": 6
+      },
+      "Suba": {
+        "Frecuencia insuficiente": 19,
+        "Desvíos / bloqueos": 25,
+        "Demora / tiempo de espera": 4,
+        "Fallas operativas": 5,
+        "Aglomeración / buses llenos": 3,
+        "Inseguridad": 3
+      },
+      "Usme": {
+        "Desvíos / bloqueos": 5,
+        "Frecuencia insuficiente": 38,
+        "Aglomeración / buses llenos": 6,
+        "Fallas operativas": 6,
+        "Inseguridad": 7,
+        "Demora / tiempo de espera": 4
+      },
+      "Calle 80": {
+        "Aglomeración / buses llenos": 38,
+        "Desvíos / bloqueos": 5,
+        "Fallas operativas": 4,
+        "Demora / tiempo de espera": 3,
+        "Inseguridad": 2,
+        "Frecuencia insuficiente": 1
+      },
+      "Portal Sur": {
+        "Frecuencia insuficiente": 3,
+        "Desvíos / bloqueos": 3,
+        "Fallas operativas": 5,
+        "Demora / tiempo de espera": 25,
+        "Aglomeración / buses llenos": 5,
+        "Inseguridad": 5
+      },
+      "Kennedy": {
+        "Demora / tiempo de espera": 3,
+        "Inseguridad": 17,
+        "Aglomeración / buses llenos": 3,
+        "Fallas operativas": 4,
+        "Desvíos / bloqueos": 3,
+        "Frecuencia insuficiente": 6
+      },
+      "Soacha": {
+        "Inseguridad": 5,
+        "Frecuencia insuficiente": 6,
+        "Aglomeración / buses llenos": 2,
+        "Desvíos / bloqueos": 3,
+        "Demora / tiempo de espera": 3,
+        "Fallas operativas": 4
+      },
+      "Engativá": {
+        "Frecuencia insuficiente": 4,
+        "Aglomeración / buses llenos": 6,
+        "Fallas operativas": 6,
+        "Desvíos / bloqueos": 4,
+        "Inseguridad": 1,
+        "Demora / tiempo de espera": 4
+      },
+      "Ciudad Bolívar": {
+        "Frecuencia insuficiente": 6,
+        "Aglomeración / buses llenos": 5,
+        "Fallas operativas": 2,
+        "Inseguridad": 2,
+        "Desvíos / bloqueos": 5,
+        "Demora / tiempo de espera": 5
+      },
+      "Portal Américo": {
+        "Frecuencia insuficiente": 14,
+        "Aglomeración / buses llenos": 8,
+        "Demora / tiempo de espera": 35,
+        "Desvíos / bloqueos": 6,
+        "Inseguridad": 2,
+        "Fallas operativas": 2
+      },
+      "Avenida Caracas": {
+        "Aglomeración / buses llenos": 39,
+        "Demora / tiempo de espera": 4,
+        "Frecuencia insuficiente": 9,
+        "Desvíos / bloqueos": 5,
+        "Inseguridad": 5,
+        "Fallas operativas": 4
+      },
+      "Autopista Norte": {
+        "Demora / tiempo de espera": 2,
+        "Fallas operativas": 4,
+        "Inseguridad": 3,
+        "Frecuencia insuficiente": 3,
+        "Desvíos / bloqueos": 2,
+        "Aglomeración / buses llenos": 3
+      },
+      "Portal Norte": {
+        "Frecuencia insuficiente": 7,
+        "Aglomeración / buses llenos": 18,
+        "Inseguridad": 3,
+        "Desvíos / bloqueos": 3,
+        "Demora / tiempo de espera": 2,
+        "Fallas operativas": 2
+      },
+      "Fontibón": {
+        "Desvíos / bloqueos": 3,
+        "Fallas operativas": 3,
+        "Aglomeración / buses llenos": 1,
+        "Demora / tiempo de espera": 3,
+        "Frecuencia insuficiente": 4,
+        "Inseguridad": 2
+      }
+    },
+    "negativas": {
+      "Suba": 39,
+      "Usme": 57,
+      "Bosa": 46,
+      "Calle 80": 30,
+      "Portal Sur": 41,
+      "Kennedy": 21,
+      "Soacha": 18,
+      "Ciudad Bolívar": 20,
+      "Portal Américo": 61,
+      "Avenida Caracas": 43,
+      "Autopista Norte": 14,
+      "Portal Norte": 25,
+      "Engativá": 19,
+      "Fontibón": 13
+    }
+  },
+  "ranking": [
+    [
+      "Portal Américo",
+      73,
+      61,
+      134.0
+    ],
+    [
+      "Usme",
+      66,
+      57,
+      123.0
+    ],
+    [
+      "Avenida Caracas",
+      66,
+      43,
+      109.0
+    ],
+    [
+      "Bosa",
+      57,
+      46,
+      103.0
+    ],
+    [
+      "Portal Sur",
+      48,
+      41,
+      89.0
+    ],
+    [
+      "Calle 80",
+      57,
+      30,
+      87.0
+    ],
+    [
+      "Suba",
+      44,
+      39,
+      83.0
+    ],
+    [
+      "Kennedy",
+      44,
+      21,
+      65.0
+    ],
+    [
+      "Portal Norte",
+      40,
+      25,
+      65.0
+    ],
+    [
+      "Engativá",
+      27,
+      19,
+      46.0
+    ],
+    [
+      "Ciudad Bolívar",
+      25,
+      20,
+      45.0
+    ],
+    [
+      "Soacha",
+      20,
+      18,
+      38.0
+    ],
+    [
+      "Autopista Norte",
+      17,
+      14,
+      31.0
+    ],
+    [
+      "Fontibón",
+      16,
+      13,
+      29.0
+    ]
+  ],
+  "propuestas": [
+    {
+      "lugar": "Portal Américo",
+      "menciones": 73,
+      "negativas": 61,
+      "ipp": 134.0,
+      "problema_dominante": "Demora / tiempo de espera",
+      "accion": "Ajustar intervalos de paso y priorizar carriles en Portal Américo"
+    },
+    {
+      "lugar": "Usme",
+      "menciones": 66,
+      "negativas": 57,
+      "ipp": 123.0,
+      "problema_dominante": "Frecuencia insuficiente",
+      "accion": "Aumentar la frecuencia de buses en Usme"
+    },
+    {
+      "lugar": "Avenida Caracas",
+      "menciones": 66,
+      "negativas": 43,
+      "ipp": 109.0,
+      "problema_dominante": "Aglomeración / buses llenos",
+      "accion": "Reforzar con buses adicionales (articulados/biarticulados) en Avenida Caracas"
+    },
+    {
+      "lugar": "Bosa",
+      "menciones": 57,
+      "negativas": 46,
+      "ipp": 103.0,
+      "problema_dominante": "Frecuencia insuficiente",
+      "accion": "Aumentar la frecuencia de buses en Bosa"
+    },
+    {
+      "lugar": "Portal Sur",
+      "menciones": 48,
+      "negativas": 41,
+      "ipp": 89.0,
+      "problema_dominante": "Demora / tiempo de espera",
+      "accion": "Ajustar intervalos de paso y priorizar carriles en Portal Sur"
+    },
+    {
+      "lugar": "Calle 80",
+      "menciones": 57,
+      "negativas": 30,
+      "ipp": 87.0,
+      "problema_dominante": "Aglomeración / buses llenos",
+      "accion": "Reforzar con buses adicionales (articulados/biarticulados) en Calle 80"
+    }
+  ],
+  "horas_pico": [
+    [
+      6,
+      67
+    ],
+    [
+      19,
+      66
+    ],
+    [
+      8,
+      48
+    ]
+  ]
+}

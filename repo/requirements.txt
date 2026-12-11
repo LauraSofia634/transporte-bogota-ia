@@ -1,0 +1,8 @@
+selenium>=4.20
+spacy>=3.7
+pytest>=8.0
+hypothesis>=6.100
+pandas>=2.0
+matplotlib>=3.8
+# Modelo de spaCy (se instala aparte):
+#   python -m spacy download es_core_news_sm
